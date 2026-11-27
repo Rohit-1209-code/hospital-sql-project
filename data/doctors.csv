@@ -1,0 +1,11 @@
+doctor_id,doctor_name,department_id,specialization,experience_years,consultation_fee
+1,Dr. Rakesh Malhotra,1,Cardiologist,18,800
+2,Dr. Sneha Kapoor,1,Cardiologist,9,600
+3,Dr. Amit Chauhan,2,Orthopedic Surgeon,14,700
+4,Dr. Pooja Bansal,3,Pediatrician,7,500
+5,Dr. Vivek Arora,3,Pediatrician,12,600
+6,Dr. Sandeep Rana,4,General Physician,20,400
+7,Dr. Meena Joshi,4,General Physician,5,300
+8,Dr. Nidhi Saxena,5,Dermatologist,8,500
+9,Dr. Kavya Reddy,6,Gynecologist,11,700
+10,Dr. Harish Menon,2,Orthopedic Surgeon,6,500

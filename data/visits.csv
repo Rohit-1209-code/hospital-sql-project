@@ -1,0 +1,31 @@
+visit_id,patient_id,doctor_id,visit_date,visit_type,diagnosis,status
+1,1,1,2026-01-05,OPD,Hypertension,Completed
+2,2,6,2026-01-12,OPD,Viral Fever,Completed
+3,3,3,2026-01-20,Emergency,Ankle Fracture,Completed
+4,4,9,2026-02-02,OPD,Routine Checkup,Completed
+5,5,2,2026-02-10,Follow-up,Hypertension,Completed
+6,6,8,2026-02-18,OPD,Skin Allergy,Completed
+7,7,4,2026-02-25,OPD,Cold and Cough,Completed
+8,8,7,2026-03-03,OPD,Acidity,Completed
+9,9,1,2026-03-08,Emergency,Chest Pain,Completed
+10,10,9,2026-03-15,Follow-up,Routine Checkup,Completed
+11,11,10,2026-03-22,OPD,Knee Pain,Completed
+12,12,5,2026-04-01,OPD,Fever,Completed
+13,13,6,2026-04-09,OPD,Diabetes,Completed
+14,14,8,2026-04-14,OPD,Acne,Cancelled
+15,15,3,2026-04-21,OPD,Back Pain,Completed
+16,16,7,2026-05-02,OPD,Headache,Completed
+17,17,1,2026-05-10,Follow-up,Heart Disease,Completed
+18,18,4,2026-05-17,Emergency,High Fever,Completed
+19,19,6,2026-05-24,OPD,Stomach Infection,Completed
+20,20,2,2026-06-03,OPD,Hypertension,Completed
+21,1,6,2026-06-11,Follow-up,Diabetes,Completed
+22,2,10,2026-06-19,OPD,Joint Pain,Cancelled
+23,4,9,2026-06-27,OPD,Irregular Periods,Completed
+24,7,5,2026-07-04,Follow-up,Cold and Cough,Completed
+25,9,3,2026-07-12,OPD,Arthritis,Completed
+26,11,6,2026-07-20,OPD,Viral Fever,Completed
+27,13,7,2026-07-28,Follow-up,Diabetes,Completed
+28,15,1,2026-08-05,Emergency,Chest Pain,Completed
+29,17,6,2026-08-13,OPD,Fever,Completed
+30,3,3,2026-08-21,Follow-up,Ankle Fracture,Completed

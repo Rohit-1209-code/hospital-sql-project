@@ -1,0 +1,9 @@
+medicine_id,medicine_name,category,price
+1,Paracetamol,Painkiller,20
+2,Amoxicillin,Antibiotic,90
+3,Ibuprofen,Painkiller,35
+4,Pantoprazole,Antacid,60
+5,Cetirizine,Antiallergic,25
+6,Atorvastatin,Cardiac,120
+7,Metformin,Diabetes,45
+8,Calcium Tablet,Supplement,80
